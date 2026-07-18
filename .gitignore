@@ -1,5 +1,84 @@
-.venv
-venv
-gridmind\Backend\__pycache__
-gridmind\Backend\.env
-misc
+# ===========================================================
+# GridMind — Smart Power Distribution & Analytics System
+# .gitignore  (Python / Flask / PostgreSQL / HTML+JS / Windows)
+# ===========================================================
+
+# ── Secrets & Environment ───────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.python-version
+.mypy_cache/
+.pyre/
+.pytype/
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Flask ────────────────────────────────────────────────────
+instance/
+flask_session/
+
+# ── Node / Frontend tooling (if added later) ─────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+.parcel-cache/
+
+# ── PostgreSQL ───────────────────────────────────────────────
+*.dump
+*.backup
+pgdata/
+
+# ── IDEs & Editors ───────────────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.history/
+
+# ── OS — Windows ─────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ── OS — macOS ───────────────────────────────────────────────
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# ── OS — Linux ───────────────────────────────────────────────
+*~
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test & Coverage ──────────────────────────────────────────
+htmlcov/
+.coverage
+.pytest_cache/
+
+# ── Temp / Misc ──────────────────────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.orig
+misc/
