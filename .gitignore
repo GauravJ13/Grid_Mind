@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ===========================================================
 # GridMind — Smart Power Distribution & Analytics System
 # .gitignore  (Python / Flask / PostgreSQL / HTML+JS / Windows)
@@ -82,3 +83,11 @@ htmlcov/
 *.swp
 *.orig
 misc/
+=======
+.venv
+venv
+gridmind\Backend\__pycache__
+gridmind\Backend\.env
+misc
+.env
+>>>>>>> a7045c770f7547e2d2c9234d7d95b9d56c8c117b
